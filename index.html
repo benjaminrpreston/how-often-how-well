@@ -102,7 +102,7 @@ svg{display:block;width:100%;overflow:visible}
   <section aria-label="Prediction">
     <div id="load"></div>
     <div class="figs" id="figs"></div>
-    <p class="acc"><b>How far to trust it:</b> the chance is typically off by 2.4 points and the accuracy by 1. Where the outcome is mostly luck (a chance between 5% and 95%), that grows to 6.6 and 2.</p>
+    <p class="acc"><b>How far to trust it:</b> the chance is typically off by 2.7 points and the accuracy by 1. Where the outcome is mostly luck (a chance between 5% and 95%), that grows to 8.3 and 2.</p>
     <h2 id="curveT">Chance of ending this close to the best possible</h2>
     <svg id="curve" height="240" role="img" aria-label="Chance of ending within each distance of the best possible accuracy"></svg>
     <h2 style="margin-top:18px">How nets end up</h2>
@@ -113,7 +113,7 @@ svg{display:block;width:100%;overflow:visible}
     <div class="ticks" id="ticks"></div>
   </section>
 </div>
-<p class="note">The predictions come from a model fitted to 22 million training runs of 2.2 million random settings. Its accuracy was checked on 2,000 settings it never saw, each trained 100 times on newly drawn data; for the chances, a miss is the typical gap between the predicted and the observed curve above, and for the typical accuracy it is the average gap. The typical net is the median one. Each net trains for 2,000 epochs, or 20,000 if it is still improving, and is judged at the epoch with the lowest error on held-out points. The best possible accuracy (that of the Bayes classifier) is below 100% when noise mixes the classes. Diverged: the weights blew up. Underfit: the net misses the pattern even on its training points. Overfit: it fits those but not new ones.</p>
+<p class="note">The predictions come from a model fitted to 22 million training runs of 2.2 million random settings. Its accuracy was checked on 2,000 settings it never saw, each trained 100 times on newly drawn data; for the chance of a good net, the miss is the typical gap between the predicted and the observed chance, and for the typical accuracy it is the average gap. The typical net is the median one. Each net trains for 2,000 epochs, or 20,000 if it is still improving, and is judged at the epoch with the lowest error on held-out points. The best possible accuracy (that of the Bayes classifier) is below 100% when noise mixes the classes. Diverged: the weights blew up. Underfit: the net misses the pattern even on its training points. Overfit: it fits those but not new ones.</p>
 </main>
 <script src="nnmodel.js"></script>
 <script src="model.js"></script>
